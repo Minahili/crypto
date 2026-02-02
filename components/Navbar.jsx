@@ -18,11 +18,11 @@ export default function Navbar() {
 
         {/* DESKTOP MENU */}
         <div className="hidden md:flex items-center gap-10 font-medium text-gray-700">
-          <a className="text-blue-600 font-semibold">Home</a>
-          <a className="hover:text-blue-600 transition">Features</a>
-          <a className="hover:text-blue-600 transition">Roadmap</a>
-          <a className="hover:text-blue-600 transition">Pages</a>
-          <a className="hover:text-blue-600 transition">Support</a>
+          <a id="/" className="text-blue-600 font-semibold">Home</a>
+          <a href="#features" className="hover:text-blue-600 transition">Features</a>
+          <a href="#roadmap"className="hover:text-blue-600 transition">Roadmap</a>
+          <a href="#blog" className="hover:text-blue-600 transition">Pages</a>
+          <a href="#contact" className="hover:text-blue-600 transition">Support</a>
 
           <button className="border border-gray-400 px-6 py-2 rounded-full hover:bg-blue-600 hover:text-white transition">
             Sign In
@@ -37,11 +37,11 @@ export default function Navbar() {
 
         {open && (
           <div className="absolute top-20 left-0 w-full bg-white shadow-lg flex flex-col items-center py-6 gap-6 md:hidden">
-            <a>Home</a>
-            <a>Features</a>
-            <a>Roadmap</a>
-            <a>Pages</a>
-            <a>Support</a>
+            <a href="/" >Home</a>
+            <a href="#features"  >Features</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#blog">Pages</a>
+            <a href="#contact">Support</a>
           </div>
         )}
       </div>

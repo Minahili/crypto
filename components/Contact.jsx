@@ -1,6 +1,6 @@
 export default function Contact() {
   return (
-    <section className="py-24 px-6 md:px-20 bg-gray-50">
+    <section id="contact" className="py-24 px-6 md:px-20 bg-gray-50">
       <div className="grid md:grid-cols-2 gap-16 items-start">
 
         {/* LEFT SIDE */}

@@ -34,7 +34,7 @@ export default function BlogSection() {
   const router = useRouter();
 
   return (
-    <section className="py-24 px-6 md:px-20 bg-blue-50 text-center">
+    <section id="blog" className="py-24 px-6 md:px-20 bg-blue-50 text-center">
 
       <p className="text-blue-600 font-semibold uppercase text-sm tracking-wider">
         LATEST NEWS

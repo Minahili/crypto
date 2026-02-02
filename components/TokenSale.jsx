@@ -42,7 +42,7 @@ const renderCustomLabel = ({
 
 export default function TokenSale() {
   return (
-    <section className="py-24 bg-gradient-to-br from-blue-50 via-slate-50 to-blue-50 relative overflow-hidden">
+    <section id="roadmap" className="py-24 bg-gradient-to-br from-blue-50 via-slate-50 to-blue-50 relative overflow-hidden">
       {/* Decorative background circles */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full filter blur-3xl opacity-30"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-200 rounded-full filter blur-3xl opacity-20"></div>
